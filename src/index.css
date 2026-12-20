@@ -14,10 +14,18 @@ html {
 }
 
 body {
-  background-color: #090909;
+  body {
+  background: linear-gradient(
+    135deg,
+    #080d24,
+    #101b38,
+    #241442
+  );
+  background-attachment: fixed;
   color: #F5F5F5;
   font-family: 'Inter', sans-serif;
   overflow-x: hidden;
+}
 }
 
 ::selection {
